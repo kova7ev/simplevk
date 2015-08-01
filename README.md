@@ -1,12 +1,10 @@
-
 ```
 #!Java
 
 private void publishToVk() {
-	Photo photo = new Photo(bytes);
+        Photo photo = new Photo(bytes);
         photo.addDescription("I'm so crazy");
-                    
-	mSimpleVk.publish(photo, new SimpleVk.OnPublishListener() {
+        mSimpleVk.publish(photo, new SimpleVk.OnPublishListener() {
         	@Override
                 public void onComplete(String id) {
                 	Log.w("API", "onComplete");
