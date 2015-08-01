@@ -4,7 +4,8 @@
 private void publishToVk() {
         Photo photo = new Photo(bytes);
         photo.addDescription("I'm so crazy");
-        mSimpleVk.publish(photo, new SimpleVk.OnPublishListener() {
+        
+        SimpleVk.publish(photo, new SimpleVk.OnPublishListener() {
         	@Override
                 public void onComplete(String id) {
                 	Log.w("API", "onComplete");
