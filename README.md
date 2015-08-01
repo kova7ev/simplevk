@@ -1,3 +1,4 @@
+
 ```
 #!Java
 
@@ -23,5 +24,5 @@ private void publishToVk() {
                 public void onFail(String reason) {
                 }
   	});
-}    
+}
 ```
