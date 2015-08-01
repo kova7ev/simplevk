@@ -1,13 +1,8 @@
-
 ```
 #!Java
 
 private void publishToVk() {
-        if (!mSimpleVk.isLogin()) {
-            mSimpleVk.login(new SimpleVk.OnLoginListener() {
-                @Override
-                public void onLogin() {
-                    Photo photo = new Photo(bytes);
+        Photo photo = new Photo(bytes);
                     photo.addDescription("I'm so crazy");
                     mSimpleVk.publish(photo, new SimpleVk.OnPublishListener() {
                         @Override
@@ -27,24 +22,7 @@ private void publishToVk() {
                         public void onFail(String reason) {
                         }
                     });
-                }
 
-                @Override
-                public void onNotAcceptingPermissions() {
-                }
-
-                @Override
-                public void onThinking() {
-                }
-
-                @Override
-                public void onException(Throwable throwable) {
-                }
-
-                @Override
-                public void onFail(String reason) {
-                }
-            });
         }    
 }
 ```
