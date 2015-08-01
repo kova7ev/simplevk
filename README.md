@@ -1,3 +1,5 @@
+Simple library for easy communicate with vk.com
+
 ```
 #!Java
 
